@@ -1,0 +1,24 @@
+<html>
+    <header>
+        <title>Forms in HTML</title>
+    </header>
+    <body>
+        <h1>Forms in HTML</h1>
+        <form>
+            <label>Name</label><br>
+            <input type="text" id="Name"><br>
+            <label>Email ID</label><br>
+            <input type="text" id="Email"><br>
+            <label>Contact Number</label><br>
+            <input type="password"><br>
+            <label>Gender</label><br>
+            <input type="radio" id="Female" Name="Gender" value="Female">Female<br>
+            <input type="radio" id="Male" Name="Gender" value="Male">Male<br>
+            <label>Favourite City</label><br>
+            <input type="checkbox" id="Lahore" Name="City" value="Lahore">Lahore<br>
+            <input type="checkbox" id="Karachi" Name="City" value="Karachi">Karachi<br>
+            <input type="checkbox" id="Islamabad" Name="City" value="Islamabad">Islamabad<br>
+            <input type="submit">
+        </form>
+    </body>
+</html>
